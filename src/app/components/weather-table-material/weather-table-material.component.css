@@ -1,0 +1,94 @@
+.weather-table-material-container {
+  margin: 20px 0;
+  padding: 20px;
+  background-color: #fafafa;
+  border-radius: 8px;
+}
+
+.weather-table-material-container h2 {
+  margin-bottom: 5px;
+  color: #333;
+  font-size: 24px;
+}
+
+.subtitle {
+  color: #666;
+  margin-bottom: 20px;
+  font-size: 14px;
+}
+
+.loading-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 40px;
+  gap: 20px;
+}
+
+.error-message {
+  padding: 20px;
+  background-color: #ffebee;
+  color: #c62828;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.no-data {
+  padding: 20px;
+  background-color: #fff3e0;
+  color: #e65100;
+  border-radius: 4px;
+  text-align: center;
+}
+
+.table-container {
+  background-color: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.weather-table {
+  width: 100%;
+}
+
+.weather-table th {
+  background-color: #3f51b5;
+  color: white;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.weather-table td {
+  font-size: 14px;
+}
+
+.weather-table tr:hover {
+  background-color: #f5f5f5;
+}
+
+.temperature-low {
+  color: #1976d2;
+  font-weight: 500;
+}
+
+.temperature-high {
+  color: #d32f2f;
+  font-weight: 500;
+}
+
+.humidity-low {
+  color: #388e3c;
+  font-weight: 500;
+}
+
+.humidity-high {
+  color: #f57c00;
+  font-weight: 500;
+}
+
+::ng-deep .mat-mdc-paginator {
+  background-color: #fafafa;
+}
+
